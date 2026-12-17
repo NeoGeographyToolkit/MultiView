@@ -217,11 +217,4 @@ include_directories(${CMAKE_SOURCE_DIR}/rayint/libs
 # Build voxblox, which provides the voxblox_mesh tool for fusing point clouds into meshes
 add_subdirectory(voxblox)
 
-# TheiaSfM
-set(BUILD_SHARED_LIBS ON CACHE INTERNAL "" FORCE)
-include_directories(${CMAKE_BINARY_DIR}/include)
-set(BUILD_DOCUMENTATION OFF CACHE INTERNAL "" FORCE)
-set(BUILD_TESTING OFF CACHE INTERNAL "" FORCE)
-add_subdirectory(TheiaSfM)
-
 endif (NOT BUILD_MVE_ONLY)

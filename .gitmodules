@@ -13,6 +13,3 @@
 [submodule "rayint"]
 	path = rayint
 	url = https://github.com/NeoGeographyToolkit/rayint.git
-[submodule "TheiaSfM"]
-	path = TheiaSfM
-	url = https://github.com/NeoGeographyToolkit/TheiaSfM.git

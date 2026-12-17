@@ -12,14 +12,16 @@ several robots with 3 front-facing cameras to scan and navigate the
 International Space Station. The current version is self-contained
 and does not depend on ROS or other parts of ISAAC.
 
-The key dependencies are [Theia SfM](https://github.com/sweeneychris/TheiaSfM) 
-for finding the initial camera poses, [Ceres Solver](http://ceres-solver.org/)
+The key dependencies are [Ceres Solver](http://ceres-solver.org/)
 for solving the calibration problem, [VoxBlox](https://github.com/ethz-asl/voxblox)
 for fusing point clouds into a mesh, and
 [MVS Texturing](https://github.com/nmoehrle/mvs-texturing) for creation of
 textured meshes. Most of the original work in this package went
 towards the creation of the calibration logic and ensuring that all
 components work together to create high-fidelity results.
+
+[Theia SfM](https://github.com/NeoGeographyToolkit/TheiaSfM), used for finding
+the initial camera poses, is built separately.
 
 These tools are shipped as part of the [NASA Ames Stereo
 Pipeline](https://github.com/NeoGeographyToolkit/StereoPipeline/releases)
@@ -93,7 +95,3 @@ from those the locations which may tell ``cmake`` to look elsewhere. Then, run:
     make -j 20 && make install
 
 The resulting tools will be installed in MultiView/install.
-
-The Theia ``view_reconstruction`` tool can fail to build if OpenGL is
-not found. It can be excluded from building by editing the appropriate
-CMakeLists.txt file.
